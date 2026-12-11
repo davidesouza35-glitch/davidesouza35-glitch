@@ -1,55 +1,106 @@
-[README.md](https://github.com/user-attachments/files/36189027/README.md)
-<h1 align="center">👋 Olá! Sou Davi de Souza da Paz</h1>
+[README_Davi_de_Souza_da_Paz.md](https://github.com/user-attachments/files/36189198/README_Davi_de_Souza_da_Paz.md)
+<h1 align="center">👋 Olá! Eu sou Davi de Souza da Paz</h1>
 
-<h3 align="center">Analista de Suporte Técnico N1/N2 | Infraestrutura de TI | Tecnologia</h3>
+<h3 align="center">Analista de Suporte Técnico N1/N2 | Infraestrutura de TI | Produto SaaS</h3>
 
 <p align="center">
-  Profissional de Tecnologia da Informação, com aproximadamente 3 anos de experiência em Suporte Técnico, atendimento ao cliente, diagnóstico de falhas e resolução de problemas em ambientes tecnológicos.
+  Suporte técnico • Diagnóstico e resolução de problemas • Atendimento ao cliente • SQL/MySQL • Infraestrutura
 </p>
 
 <p align="center">
-  Tenho conhecimentos em bancos de dados, SQL, MySQL e ferramentas de gerenciamento. Atualmente, estou aprofundando meus conhecimentos em Infraestrutura de TI, Administração de Servidores, Virtualização e Proxmox VE.
+  <a href="mailto:davidesouza35@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
+  </a>
+  <a href="https://www.linkedin.com/in/davi-souza2027/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </p>
 
 ---
 
-<h2 align="left">👨‍💻 Sobre mim</h2>
+## 👨‍💻 Sobre mim
 
-- 🎓 Formação superior em Tecnologia da Informação e Comunicação (TIC).
-- 🖥️ Experiência com Suporte Técnico N1/N2 e Help Desk.
-- 🔎 Diagnóstico de falhas e resolução de problemas técnicos.
-- 🗄️ Conhecimentos em SQL, MySQL e gerenciamento de bancos de dados.
-- 🖧 Estudos em infraestrutura, servidores e virtualização.
-- ⚙️ Aprofundando conhecimentos em Proxmox VE.
-- 📚 Sempre aprendendo e explorando novas tecnologias.
-- 🌎 Brasil | Disponível para oportunidades Home Office.
+Sou profissional de Tecnologia da Informação com experiência em suporte técnico N1/N2, atendimento ao cliente, análise de falhas e resolução de problemas em sistemas e serviços tecnológicos.
+
+Atuei com suporte a produto digital/SaaS e desenvolvi competências em investigação de incidentes, análise de logs, diagnóstico técnico, acompanhamento de solicitações e comunicação com usuários. Tenho conhecimentos em SQL e MySQL e venho ampliando meus estudos em infraestrutura, administração de servidores, virtualização e Proxmox VE.
+
+Tenho perfil analítico, proativo e colaborativo, com foco em solucionar problemas e oferecer uma boa experiência ao cliente. Busco oportunidades remotas nas áreas de Suporte Técnico, Suporte a Sistemas/SaaS e Infraestrutura de TI.
 
 ---
 
-<h2 align="left">🛠️ Linguagens, Tecnologias e Ferramentas</h2>
+## 💼 Experiência profissional
 
-<h3 align="left">Suporte Técnico e Sistemas</h3>
+### Goomer — Cardápio Digital
+**Suporte Técnico N1/N2**  
+`11/04/2022 – 18/02/2025`
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Help_Desk-0078D4?style=for-the-badge" alt="Help Desk"/>
-  <img src="https://img.shields.io/badge/Suporte_Técnico-00599C?style=for-the-badge" alt="Suporte Técnico"/>
-  <img src="https://img.shields.io/badge/Troubleshooting-333333?style=for-the-badge" alt="Troubleshooting"/>
+- Atendimento e suporte técnico a clientes de uma plataforma digital para o segmento de alimentação.
+- Investigação, diagnóstico e resolução de problemas relacionados ao sistema.
+- Análise de ocorrências e coleta de informações para identificar a causa de falhas.
+- Acompanhamento de solicitações e encaminhamento de situações que exigiam atuação de outros níveis ou equipes.
+- Orientação aos usuários e comunicação de soluções de forma clara.
+- Atuação com foco na continuidade da operação dos clientes e na experiência de uso do produto.
+
+### Profissional autônomo — Serviços digitais e vendas online
+**Atuação autônoma**
+
+- Atendimento e relacionamento com clientes.
+- Organização e acompanhamento de demandas.
+- Utilização de ferramentas e plataformas digitais.
+- Resolução de problemas operacionais e suporte às atividades do negócio.
+
+### Super-A Supermercado
+**Operador de Caixa**  
+`2026 – 4 meses`
+
+- Atendimento ao público e suporte durante o processo de compra.
+- Operação de caixa e realização de rotinas de pagamento.
+- Organização e atenção aos procedimentos operacionais.
+- Comunicação com clientes e colaboração com a equipe.
+
+---
+
+## 🧰 Conhecimentos técnicos
+
+### Suporte, atendimento e operações
+<p>
+  <img src="https://img.shields.io/badge/Suporte_Técnico-N1%2FN2-1769AA?style=for-the-badge" alt="Suporte N1/N2"/>
+  <img src="https://img.shields.io/badge/Help_Desk-Service_Desk-345995?style=for-the-badge" alt="Help Desk"/>
+  <img src="https://img.shields.io/badge/Atendimento_ao_Cliente-Customer_Support-287A65?style=for-the-badge" alt="Atendimento ao cliente"/>
+  <img src="https://img.shields.io/badge/Troubleshooting-Diagnóstico-555555?style=for-the-badge" alt="Troubleshooting"/>
 </p>
 
-<h3 align="left">Banco de Dados</h3>
+### Plataformas e ferramentas
+<p>
+  <a href="https://www.atlassian.com/software/jira">
+    <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
+  </a>
+  <a href="https://www.hubspot.com/">
+    <img src="https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white" alt="HubSpot"/>
+  </a>
+  <a href="https://grafana.com/">
+    <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
+  </a>
+  <a href="https://www.zendesk.com/">
+    <img src="https://img.shields.io/badge/Zendesk-03363D?style=for-the-badge&logo=zendesk&logoColor=white" alt="Zendesk"/>
+  </a>
+  <a href="https://git-scm.com/">
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  </a>
+</p>
 
-<p align="left">
+### Banco de dados
+<p>
   <a href="https://www.mysql.com/">
-    <img src="https://skillicons.dev/icons?i=mysql" width="45" alt="MySQL"/>
+    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
   </a>
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
   <img src="https://img.shields.io/badge/HeidiSQL-2C3E50?style=for-the-badge" alt="HeidiSQL"/>
   <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP"/>
 </p>
 
-<h3 align="left">Infraestrutura e Virtualização</h3>
-
-<p align="left">
+### Infraestrutura e virtualização
+<p>
   <a href="https://www.proxmox.com/">
     <img src="https://img.shields.io/badge/Proxmox_VE-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox VE"/>
   </a>
@@ -61,77 +112,51 @@
   <img src="https://img.shields.io/badge/Ceph-EF5C55?style=for-the-badge" alt="Ceph"/>
 </p>
 
-<h3 align="left">Controle de Versão</h3>
+---
 
-<p align="left">
-  <a href="https://git-scm.com/">
-    <img src="https://skillicons.dev/icons?i=git" width="45" alt="Git"/>
-  </a>
-  <a href="https://github.com/">
-    <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/>
-  </a>
-</p>
+## 🎓 Formação
+
+**Tecnologia da Informação e Comunicação (TIC)**  
+Ensino superior — conforme informado no currículo enviado.
 
 ---
 
-<h2 align="left">📚 Conhecimentos em desenvolvimento</h2>
+## 🎯 Áreas de interesse
 
-- Administração de servidores.
-- Proxmox VE e virtualização.
-- Máquinas virtuais e containers.
-- Cluster e Alta Disponibilidade (HA).
-- Armazenamento: ZFS, LVM, NFS e Ceph.
-- Estratégias de Backup e Recuperação de Dados.
-- Conceitos de RPO e RTO.
-- Administração e gerenciamento de ambientes de TI.
+- Analista de Suporte Técnico N1/N2
+- Analista de Suporte a Sistemas e produtos SaaS
+- Help Desk / Service Desk
+- Analista de Infraestrutura de TI
+- Administração de Sistemas
 
----
-
-<h2 align="left">🎯 Objetivos profissionais</h2>
-
-Busco oportunidades nas áreas de:
-
-- Analista de Suporte Técnico N1/N2.
-- Analista de Infraestrutura de TI.
-- Suporte Técnico de Sistemas SaaS.
-- Help Desk e Service Desk.
-- Administração de Sistemas.
-
-Tenho interesse em oportunidades Home Office, nas quais possa aplicar meus conhecimentos, aprender novas tecnologias e contribuir com o crescimento da equipe.
+**Modelo de trabalho de interesse:** Home Office / Remoto.
 
 ---
 
-<h2 align="left">📊 GitHub Statistics</h2>
+## 📊 GitHub
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=davidesouza35-glitch&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidesouza35-glitch&layout=compact&theme=tokyonight" alt="Linguagens mais utilizadas"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=davidesouza35-glitch&show_icons=true&theme=tokyonight&include_all_commits=true" alt="Estatísticas do GitHub"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidesouza35-glitch&layout=compact&theme=tokyonight" alt="Linguagens mais utilizadas"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=davidesouza35-glitch&theme=tokyonight" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=davidesouza35-glitch&theme=tokyonight" alt="GitHub streak"/>
 </p>
 
 ---
 
-<h2 align="left">📫 Entre em contato</h2>
+## 📬 Contato
 
-<p align="left">
-  <a href="mailto:davidesouza35@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-</p>
+- **E-mail:** [davidesouza35@gmail.com](mailto:davidesouza35@gmail.com)
+- **LinkedIn:** [linkedin.com/in/davi-souza2027](https://www.linkedin.com/in/davi-souza2027/)
+- **GitHub:** [github.com/davidesouza35-glitch](https://github.com/davidesouza35-glitch)
+- **Localização:** Brasil
 
-<p align="left">
-  📍 Brasil
+---
+
+<p align="center">
+  Obrigado por visitar meu perfil! 🚀
   <br/>
-  💼 Disponível para oportunidades Home Office
-</p>
-
----
-
-<h3 align="center">⭐ Obrigado por visitar meu perfil!</h3>
-
-<p align="center">
-  <i>"A tecnologia evolui constantemente, e o aprendizado também deve evoluir."</i>
+  <i>Aprendizado contínuo, colaboração e tecnologia para resolver problemas.</i>
 </p>
