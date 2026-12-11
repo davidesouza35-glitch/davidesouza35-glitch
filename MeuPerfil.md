@@ -1,4 +1,4 @@
-[README_Davi_de_Souza_da_Paz.md](https://github.com/user-attachments/files/36189198/README_Davi_de_Souza_da_Paz.md)
+[README_Davi_de_Souza_da_Paz_atualizado.md](https://github.com/user-attachments/files/36189346/README_Davi_de_Souza_da_Paz_atualizado.md)
 <h1 align="center">👋 Olá! Eu sou Davi de Souza da Paz</h1>
 
 <h3 align="center">Analista de Suporte Técnico N1/N2 | Infraestrutura de TI | Produto SaaS</h3>
@@ -148,6 +148,7 @@ Ensino superior — conforme informado no currículo enviado.
 
 ## 📬 Contato
 
+- **Telefone / WhatsApp:** [+55 48 9845-9626](https://wa.me/554898459626)
 - **E-mail:** [davidesouza35@gmail.com](mailto:davidesouza35@gmail.com)
 - **LinkedIn:** [linkedin.com/in/davi-souza2027](https://www.linkedin.com/in/davi-souza2027/)
 - **GitHub:** [github.com/davidesouza35-glitch](https://github.com/davidesouza35-glitch)
