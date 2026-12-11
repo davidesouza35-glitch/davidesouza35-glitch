@@ -1,4 +1,4 @@
-[README_Davi_de_Souza_da_Paz_atualizado.md](https://github.com/user-attachments/files/36189346/README_Davi_de_Souza_da_Paz_atualizado.md)
+[README_Davi_de_Souza_da_Paz_Giassi_2011_2017.md](https://github.com/user-attachments/files/36189510/README_Davi_de_Souza_da_Paz_Giassi_2011_2017.md)
 <h1 align="center">👋 Olá! Eu sou Davi de Souza da Paz</h1>
 
 <h3 align="center">Analista de Suporte Técnico N1/N2 | Infraestrutura de TI | Produto SaaS</h3>
@@ -49,14 +49,18 @@ Tenho perfil analítico, proativo e colaborativo, com foco em solucionar problem
 - Utilização de ferramentas e plataformas digitais.
 - Resolução de problemas operacionais e suporte às atividades do negócio.
 
-### Super-A Supermercado
-**Operador de Caixa**  
-`2026 – 4 meses`
+### Supermercado Giassi
+**Repositor**  
+`2011 – 2017 | 6 anos`
 
-- Atendimento ao público e suporte durante o processo de compra.
-- Operação de caixa e realização de rotinas de pagamento.
-- Organização e atenção aos procedimentos operacionais.
-- Comunicação com clientes e colaboração com a equipe.
+- Reposição e organização de mercadorias nas gôndolas e áreas de exposição.
+- Recebimento e conferência de mercadorias, verificando quantidades e condições dos produtos.
+- Verificação de prazos de validade e identificação de produtos próximos do vencimento.
+- Organização e controle de estoque, mantendo os produtos armazenados corretamente.
+- Separação e despacho de mercadorias, conforme as demandas da operação.
+- Precificação e conferência de etiquetas, mantendo as informações dos produtos atualizadas.
+- Manutenção da limpeza, organização e abastecimento do setor.
+- Apoio no atendimento aos clientes e na localização de produtos.
 
 ---
 
